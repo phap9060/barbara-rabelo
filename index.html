@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbara Rabelo | Advogada</title>
+<meta name="description" content="Barbara Rabelo, advogada. Atuação em Direito de Família e Sucessões, Cível, Trabalhista e do Consumidor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --papel: #f4f5f2;
+  --tinta: #17211f;
+  --suave: #53605c;
+  --linha: #cdd3ce;
+  --verde: #17352f;
+  --verde-claro: #b9cbc3;
+  --titulo: "Libre Caslon Display", Georgia, serif;
+  --texto: "Public Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.65 var(--texto); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.caixa { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+h1, h2 { font-family: var(--titulo); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
+h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
+
+/* Topo */
+header { position: sticky; top: 0; z-index: 2; background: var(--papel); border-bottom: 1px solid var(--linha); }
+header .caixa { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.25rem; }
+.marca { font: 400 1.4rem/1 var(--titulo); text-decoration: none; white-space: nowrap; }
+nav { display: flex; gap: 2rem; font-size: .95rem; }
+nav a { text-decoration: none; padding-block: .6rem; }
+nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
+
+/* Abertura */
+.abertura { background: var(--verde); color: var(--papel); }
+.abertura .caixa { display: grid; grid-template-columns: 1.55fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: stretch; }
+.abertura .fala { padding-block: clamp(3.5rem, 9vw, 7.5rem); }
+h1 { font-size: clamp(3.2rem, 8.5vw, 6.5rem); line-height: .98; }
+.abertura p { max-width: 33rem; margin-top: 1.75rem; font-size: 1.1875rem; color: #dfe7e2; }
+.botao { display: inline-block; margin-top: 2.25rem; padding: .9rem 1.6rem; border: 0; border-radius: 2px; background: var(--papel); color: var(--verde); font: 600 1rem/1.4 var(--texto); text-decoration: none; cursor: pointer; transition: background .15s; }
+.botao:hover { background: var(--verde-claro); }
+.retrato { display: grid; place-items: center; min-height: 20rem; background: #10261f; overflow: hidden; }
+.retrato span { font: 400 clamp(7rem, 15vw, 12rem)/1 var(--titulo); letter-spacing: -.06em; color: #3f6257; }
+.retrato img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Seções */
+section.bloco { padding-block: clamp(4rem, 9vw, 7rem); }
+.duas { display: grid; grid-template-columns: 1fr 1.9fr; gap: 2rem clamp(2rem, 6vw, 5rem); }
+.areas { list-style: none; padding: 0; }
+.areas li { display: grid; grid-template-columns: 13rem 1fr; gap: .4rem 2rem; padding-block: 1.6rem; border-top: 1px solid var(--linha); }
+.areas li:last-child { border-bottom: 1px solid var(--linha); }
+.areas p, .passos p { color: var(--suave); }
+.sobre { background: #e6eae5; }
+.sobre .texto { max-width: 38rem; }
+.sobre .texto p + p { margin-top: 1.1rem; }
+.passos { padding-left: 1.4rem; max-width: 38rem; }
+.passos li { padding-left: .6rem; }
+.passos li + li { margin-top: 1.75rem; }
+.passos li::marker { font-weight: 600; }
+
+/* Contato */
+.contato { background: var(--verde); color: var(--papel); }
+.contato .duas { grid-template-columns: 1fr 1.2fr; }
+.contato dl { margin-top: 2rem; }
+.contato dt { font-size: .9rem; color: var(--verde-claro); }
+.contato dd { margin: 0 0 1.1rem; overflow-wrap: anywhere; }
+.contato dd a { text-underline-offset: .25em; }
+label { display: block; margin-bottom: 1.25rem; font-weight: 500; }
+input, textarea { display: block; width: 100%; margin-top: .4rem; padding: .8rem .9rem; border: 1px solid #6f8d82; border-radius: 2px; background: #10261f; color: var(--papel); font: inherit; font-weight: 400; }
+textarea { min-height: 8rem; resize: vertical; }
+form .botao { margin-top: .25rem; }
+.nota { margin-top: 1rem; font-size: .9rem; color: var(--verde-claro); }
+
+footer { padding-block: 2rem; font-size: .9rem; color: var(--suave); }
+footer .caixa { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+
+@media (max-width: 48rem) {
+  nav { gap: 1.1rem; font-size: .9rem; }
+  nav .extra { display: none; }
+  .abertura .caixa, .duas, .contato .duas { grid-template-columns: 1fr; }
+  .abertura .caixa { gap: 0; }
+  .retrato { min-height: 0; height: 17rem; margin-bottom: 2.5rem; }
+  .areas li { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="caixa">
+    <a class="marca" href="#inicio">Barbara Rabelo</a>
+    <nav aria-label="Principal">
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a class="extra" href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="abertura">
+    <div class="caixa">
+      <div class="fala">
+        <h1>Barbara Rabelo</h1>
+        <p>Advogada. Orientação jurídica clara e acompanhamento atento, da primeira conversa ao encerramento do caso.</p>
+        <a class="botao" href="#contato">Entrar em contato</a>
+      </div>
+      <!-- FOTO: substitua o <span> por <img src="foto.jpg" alt="Barbara Rabelo"> -->
+      <div class="retrato"><span aria-hidden="true">BR</span></div>
+    </div>
+  </div>
+
+  <section class="bloco" id="areas">
+    <div class="caixa duas">
+      <h2>Áreas de atuação</h2>
+      <ul class="areas">
+        <li><h3>Família e Sucessões</h3><p>Divórcio, guarda, pensão alimentícia, união estável, inventário e testamento.</p></li>
+        <li><h3>Direito Civil</h3><p>Elaboração e revisão de contratos, cobranças, responsabilidade civil e questões de vizinhança.</p></li>
+        <li><h3>Direito do Trabalho</h3><p>Verbas rescisórias, horas extras, reconhecimento de vínculo e acordos.</p></li>
+        <li><h3>Direito do Consumidor</h3><p>Cobranças indevidas, negativação, produtos e serviços com defeito.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bloco sobre" id="sobre">
+    <div class="caixa duas">
+      <h2>Sobre</h2>
+      <div class="texto">
+        <p>Quem procura uma advogada quase sempre está diante de uma decisão importante. Por isso, cada caso é estudado individualmente, e o cliente sabe em que etapa está e quais são os próximos passos.</p>
+        <p>A linguagem é direta. Riscos, prazos e alternativas são explicados antes de qualquer medida, e as informações compartilhadas são protegidas pelo sigilo profissional.</p>
+        <!-- FORMAÇÃO: acrescente aqui faculdade, especializações e experiência. -->
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="atendimento">
+    <div class="caixa duas">
+      <h2>Como funciona o atendimento</h2>
+      <ol class="passos">
+        <li><h3>Primeiro contato</h3><p>Você descreve a situação em poucas linhas e agendamos uma conversa.</p></li>
+        <li><h3>Análise do caso</h3><p>Os documentos são examinados e as alternativas jurídicas, apresentadas com seus riscos e prazos.</p></li>
+        <li><h3>Acompanhamento</h3><p>Definido o caminho, você é informado sobre cada andamento relevante.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bloco contato" id="contato">
+    <div class="caixa duas">
+      <div>
+        <h2>Contato</h2>
+        <dl>
+          <dt>WhatsApp</dt><dd><a data-link="whatsapp" data-campo="telefone"></a></dd>
+          <dt>E-mail</dt><dd><a data-link="email" data-campo="email"></a></dd>
+          <dt>Endereço</dt><dd data-campo="endereco"></dd>
+        </dl>
+      </div>
+      <form>
+        <label>Nome <input name="nome" autocomplete="name" required></label>
+        <label>Como posso ajudar? <textarea name="mensagem" required></textarea></label>
+        <button class="botao">Enviar pelo WhatsApp</button>
+        <p class="nota">O WhatsApp abrirá com a mensagem pronta. Evite incluir dados sensíveis neste primeiro contato.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="caixa">
+    <span>Barbara Rabelo, advogada. <span data-campo="oab"></span></span>
+    <span>Conteúdo de caráter informativo.</span>
+  </div>
+</footer>
+
+<script>
+// ===== PREENCHA AQUI OS DADOS REAIS =====
+const DADOS = {
+  whatsapp: "5500000000000",          // 55 + DDD + número, só dígitos
+  telefone: "(00) 00000-0000",
+  email: "contato@exemplo.com.br",
+  endereco: "Rua, número, cidade/UF",
+  oab: "OAB/UF 000.000"
+};
+// ========================================
+
+const linkWhatsapp = "https://wa.me/" + DADOS.whatsapp;
+document.querySelectorAll("[data-campo]").forEach(el => { el.textContent = DADOS[el.dataset.campo]; });
+document.querySelector('[data-link="whatsapp"]').href = linkWhatsapp;
+document.querySelector('[data-link="email"]').href = "mailto:" + DADOS.email;
+
+document.querySelector("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const texto = `Olá, meu nome é ${f.get("nome").trim()}. ${f.get("mensagem").trim()}`;
+  location.href = linkWhatsapp + "?text=" + encodeURIComponent(texto);
+});
+</script>
+</body>
+</html>
